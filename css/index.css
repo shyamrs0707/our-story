@@ -1,0 +1,634 @@
+/*==========================================================
+    OUR STORY ❤️
+    INDEX.CSS
+==========================================================*/
+
+
+/*==========================================================
+    HERO SECTION
+==========================================================*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:120px 20px 80px;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+
+/*==========================================================
+    GLASS CARD
+==========================================================*/
+
+.hero .glass-card{
+
+    width:100%;
+
+    max-width:620px;
+
+    padding:60px 55px;
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+/*==========================================================
+    GLASS LIGHT EFFECT
+==========================================================*/
+
+.hero .glass-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:300px;
+
+    height:300px;
+
+    background:radial-gradient(circle,
+        rgba(255,255,255,.18),
+        transparent 70%);
+
+    top:-140px;
+
+    left:-140px;
+
+    pointer-events:none;
+
+}
+
+.hero .glass-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    background:radial-gradient(circle,
+        rgba(255,0,120,.12),
+        transparent 70%);
+
+    bottom:-100px;
+
+    right:-80px;
+
+    pointer-events:none;
+
+}
+
+
+/*==========================================================
+    BADGE
+==========================================================*/
+
+.badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:8px 20px;
+
+    margin-bottom:30px;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    color:#ffd4e5;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    letter-spacing:.5px;
+
+}
+
+
+/*==========================================================
+    SUB TITLE
+==========================================================*/
+
+.hero h2{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:58px;
+
+    font-weight:400;
+
+    color:#ffd7e8;
+
+    margin-bottom:10px;
+
+}
+
+
+/*==========================================================
+    MAIN TITLE
+==========================================================*/
+
+.hero h1{
+
+    font-size:70px;
+
+    font-weight:700;
+
+    line-height:1.1;
+
+    color:#ffffff;
+
+    margin-bottom:25px;
+
+    text-shadow:
+
+        0 5px 30px rgba(255,255,255,.15);
+
+}
+/*==========================================================
+    DESCRIPTION
+==========================================================*/
+
+.hero p{
+
+    max-width:460px;
+
+    margin:0 auto 40px;
+
+    color:rgba(255,255,255,.82);
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    font-weight:300;
+
+}
+
+
+/*==========================================================
+    START JOURNEY BUTTON
+==========================================================*/
+
+#startJourney{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    padding:18px 42px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4d8d,
+        #ff7eb3
+    );
+
+    color:#ffffff;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    cursor:pointer;
+
+    transition:all .35s ease;
+
+    box-shadow:
+
+        0 15px 35px rgba(255,77,141,.35);
+
+}
+
+
+#startJourney:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:
+
+        0 22px 45px rgba(255,77,141,.45);
+
+}
+
+
+#startJourney:active{
+
+    transform:scale(.96);
+
+}
+
+
+/*==========================================================
+    BUTTON ICON
+==========================================================*/
+
+#startJourney i{
+
+    transition:transform .35s;
+
+}
+
+
+#startJourney:hover i{
+
+    transform:scale(1.2);
+
+}
+
+
+/*==========================================================
+    SMALL NOTE
+==========================================================*/
+
+.hero small{
+
+    display:block;
+
+    margin-top:25px;
+
+    color:rgba(255,255,255,.65);
+
+    font-size:14px;
+
+    letter-spacing:.5px;
+
+}
+/*==========================================================
+    FLOATING GLASS CARD
+==========================================================*/
+
+/* .hero .glass-card{
+
+    animation:floatCard 6s ease-in-out infinite;
+
+} */
+
+@keyframes floatCard{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+/*==========================================================
+    TITLE GRADIENT
+==========================================================*/
+
+.hero h1{
+
+    background:linear-gradient(
+        90deg,
+        #ffffff,
+        #ffd4e5,
+        #ffffff
+    );
+
+    background-size:200% auto;
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+    animation:shineText 6s linear infinite;
+
+}
+
+@keyframes shineText{
+
+    from{
+
+        background-position:0% center;
+
+    }
+
+    to{
+
+        background-position:200% center;
+
+    }
+
+}
+
+
+/*==========================================================
+    SUBTITLE GLOW
+==========================================================*/
+
+.hero h2{
+
+    text-shadow:
+
+        0 0 12px rgba(255,255,255,.35),
+
+        0 0 35px rgba(255,77,141,.25);
+
+}
+
+
+/*==========================================================
+    BUTTON PULSE
+==========================================================*/
+
+#startJourney{
+
+    animation:buttonPulse 3s infinite;
+
+}
+
+@keyframes buttonPulse{
+
+    0%{
+
+        box-shadow:
+        0 0 0 rgba(255,77,141,.45);
+
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 30px rgba(255,77,141,.55);
+
+    }
+
+    100%{
+
+        box-shadow:
+        0 0 0 rgba(255,77,141,.45);
+
+    }
+
+}
+
+
+/*==========================================================
+    FADE IN
+==========================================================*/
+
+.hero{
+
+    animation:fadeHero 1.4s ease;
+
+}
+
+@keyframes fadeHero{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*==========================================================
+    FOOTER
+==========================================================*/
+
+footer{
+
+    position:fixed;
+
+    left:0;
+
+    bottom:20px;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:14px;
+
+    color:rgba(255,255,255,.65);
+
+    letter-spacing:.5px;
+
+    z-index:20;
+
+}
+
+footer strong{
+
+    color:#ff7eb3;
+
+}
+
+
+/*==========================================================
+    TABLET
+==========================================================*/
+
+@media(max-width:992px){
+
+    .hero .glass-card{
+
+        max-width:560px;
+
+        padding:50px 40px;
+
+    }
+
+    .hero h1{
+
+        font-size:58px;
+
+    }
+
+    .hero h2{
+
+        font-size:48px;
+
+    }
+
+}
+
+
+/*==========================================================
+    MOBILE
+==========================================================*/
+
+@media(max-width:768px){
+
+    .hero{
+
+        padding:90px 20px;
+
+    }
+
+    .hero .glass-card{
+
+        padding:40px 28px;
+
+        border-radius:22px;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+    .hero h2{
+
+        font-size:38px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+        line-height:1.7;
+
+    }
+
+    #startJourney{
+
+        width:100%;
+
+        padding:16px;
+
+        font-size:17px;
+
+    }
+
+    .badge{
+
+        font-size:12px;
+
+        padding:7px 16px;
+
+    }
+
+    footer{
+
+        position:relative;
+
+        margin-top:40px;
+
+        bottom:auto;
+
+        padding-bottom:25px;
+
+    }
+
+}
+
+
+/*==========================================================
+    SMALL MOBILE
+==========================================================*/
+
+@media(max-width:480px){
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .hero h2{
+
+        font-size:30px;
+
+    }
+
+    .hero p{
+
+        font-size:15px;
+
+    }
+
+    .glass-card{
+
+        padding:35px 22px;
+
+    }
+
+}
+#startJourney{
+
+    display:flex;
+
+    width:280px;
+
+    height:60px;
+
+    margin:35px auto;
+
+    align-items:center;
+
+    justify-content:center;
+
+    visibility:visible !important;
+
+    opacity:1 !important;
+
+    position:relative;
+
+    z-index:999;
+}

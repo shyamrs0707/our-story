@@ -1,0 +1,550 @@
+/*==========================================================
+    OUR STORY ❤️
+    GLOBAL.CSS
+==========================================================*/
+
+
+/*==========================================================
+    GOOGLE FONT
+==========================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+
+
+/*==========================================================
+    RESET
+==========================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#050816;
+
+    color:#ffffff;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+    position:relative;
+
+}
+
+
+/*==========================================================
+    SELECTION
+==========================================================*/
+
+::selection{
+
+    background:#ff4d8d;
+
+    color:#ffffff;
+
+}
+
+
+/*==========================================================
+    SCROLLBAR
+==========================================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#050816;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff4d8d;
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ff7eb3;
+
+}
+
+
+/*==========================================================
+    LINKS
+==========================================================*/
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+
+/*==========================================================
+    BUTTON
+==========================================================*/
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+
+/*==========================================================
+    IMAGES
+==========================================================*/
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+
+/*==========================================================
+    BACKGROUND
+==========================================================*/
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-10;
+
+    background:
+    radial-gradient(circle at top left,#4527a0 0%,transparent 35%),
+    radial-gradient(circle at bottom right,#b5179e 0%,transparent 35%),
+    linear-gradient(180deg,#050816,#0b1026,#050816);
+
+}
+
+
+/*==========================================================
+    STARS
+==========================================================*/
+
+#stars{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:-8;
+
+}
+
+.star{
+
+    position:absolute;
+
+    background:#ffffff;
+
+    border-radius:50%;
+
+    animation:twinkle infinite ease-in-out;
+
+}
+
+
+/*==========================================================
+    SHOOTING STARS
+==========================================================*/
+
+#shootingStars{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:-7;
+
+}
+
+.shooting-star{
+
+    position:absolute;
+
+    width:160px;
+
+    height:2px;
+
+    background:linear-gradient(to right,#ffffff,transparent);
+
+    transform:rotate(-25deg);
+
+    opacity:.8;
+
+}
+
+
+/*==========================================================
+    FLOATING HEARTS
+==========================================================*/
+
+#floatingHearts{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-6;
+
+}
+
+.floating-heart{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    color:#ff4d8d;
+
+    animation:floatHeart linear forwards;
+
+}
+
+
+/*==========================================================
+    MOON
+==========================================================*/
+
+.moon{
+
+    position:fixed;
+
+    top:80px;
+
+    right:80px;
+
+    width:170px;
+
+    height:170px;
+
+    border-radius:50%;
+
+    background:#f8f8f8;
+
+    box-shadow:
+    0 0 40px rgba(255,255,255,.6),
+    0 0 90px rgba(255,255,255,.25);
+
+    z-index:-5;
+
+}
+
+.moon::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:20px;
+
+    height:20px;
+
+    background:#dddddd;
+
+    border-radius:50%;
+
+    top:40px;
+
+    left:45px;
+
+    opacity:.4;
+
+}
+
+.moon::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:12px;
+
+    height:12px;
+
+    background:#d6d6d6;
+
+    border-radius:50%;
+
+    right:50px;
+
+    bottom:40px;
+
+    opacity:.35;
+
+}
+
+
+/*==========================================================
+    MUSIC BUTTON
+==========================================================*/
+
+#musicBtn{
+
+    position:fixed;
+
+    top:35px;
+
+    right:35px;
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:#ffffff;
+
+    font-size:20px;
+
+    transition:.35s;
+
+    z-index:1000;
+
+}
+
+#musicBtn:hover{
+
+    transform:scale(1.08);
+
+}
+
+#musicBtn.playing{
+
+    color:#ff4d8d;
+
+}
+
+
+/*==========================================================
+    GLASS CARD
+==========================================================*/
+
+.glass-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.45);
+
+    border-radius:28px;
+
+}
+
+
+/*==========================================================
+    LOADER
+==========================================================*/
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#050816;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    z-index:99999;
+
+    transition:.7s;
+
+}
+
+.loader-heart{
+
+    font-size:70px;
+
+    animation:heartbeat 1s infinite;
+
+}
+
+#loader h2{
+
+    font-weight:400;
+
+    color:#ffffff;
+
+}
+
+
+/*==========================================================
+    FOOTER
+==========================================================*/
+
+footer{
+
+    text-align:center;
+
+    padding:30px;
+
+    color:#cccccc;
+
+    font-size:14px;
+
+}
+
+
+/*==========================================================
+    ANIMATIONS
+==========================================================*/
+
+@keyframes heartbeat{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.2);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+
+        opacity:.2;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes floatHeart{
+
+    from{
+
+        transform:translateY(0);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-110vh);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/*==========================================================
+    RESPONSIVE
+==========================================================*/
+
+@media(max-width:768px){
+
+    .moon{
+
+        width:120px;
+
+        height:120px;
+
+        right:20px;
+
+        top:20px;
+
+    }
+
+    #musicBtn{
+
+        width:50px;
+
+        height:50px;
+
+        top:20px;
+
+        right:20px;
+
+    }
+
+}
